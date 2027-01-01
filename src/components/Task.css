@@ -1,0 +1,15 @@
+
+.task {
+    max-width: 100%;
+    padding: 4px 15px 5px 15px;
+    border: 2px solid rgba(120,255,255,0.5);
+    border-radius: 8px;
+    text-align: left;
+    white-space: nowrap;
+    overflow-x: hidden;
+    overflow-y: hidden;
+    text-overflow: ellipsis;
+}
+.task:hover{
+    background: rgba(120,120,120,1);
+}

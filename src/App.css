@@ -1,0 +1,9 @@
+
+#matrix-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 20px; /* Optional: adds space between your grid items */
+
+    margin: 5%;    /* 2. Centers the container horizontally on the page */
+}

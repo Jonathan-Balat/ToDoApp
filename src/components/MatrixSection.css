@@ -1,0 +1,62 @@
+
+.matrix-section {
+    min-width: 50%;
+    min-height: 100%;
+    padding: 5px;
+    border: 2px solid rgba(255,255,255,0.5);
+    border-radius: 8px;
+    height: 200px;
+}
+
+.matrix-section > h2 {
+    margin: 0px 0px 12px 5px;
+    font-weight: bold;
+    justify-self: start;
+}
+
+.matrix-section > button {
+    width: 100%;
+    text-align: start;
+}
+
+.task-section {
+    display: flex;
+    flex-direction: column;
+    padding: 0px;
+    margin: 0px;
+    height: 60%;
+    overflow-y: auto;
+}
+
+.task-button {
+height: 20%;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+}
+
+.task-button > button {
+    background: rgba(255,255,255,0.1);
+}
+
+.task-button > input {
+    background: rgba(255,255,255,0.1);
+    width: 100%;
+}
+
+.matrix-do {
+    background: rgba(100,10,10,0.5);
+}
+
+.matrix-schedule {
+    background: rgba(10,100,10,0.5);
+}
+
+.matrix-delegate {
+    background: rgba(10,10,100,0.5);
+}
+
+.matrix-eliminate {
+    background: rgba(100,10,100,0.5);
+}
+
